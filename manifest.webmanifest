@@ -1,0 +1,9 @@
+{
+  "name": "Grounded \u2014 Walk. Loop. Claim.",
+  "short_name": "Grounded",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e9edf6",
+  "theme_color": "#e9edf6",
+  "icons": []
+}
